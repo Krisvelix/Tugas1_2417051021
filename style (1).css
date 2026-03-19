@@ -1,0 +1,92 @@
+/* Import font cantik */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    background: #f5f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Card */
+.card {
+    width: 320px;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    color: white;
+}
+
+/* Foto profil */
+.profile {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    margin-bottom: 10px;
+}
+
+/* Nama */
+h3 {
+    font-weight: 600;
+}
+
+/* Bio */
+.bio {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 15px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin: 6px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+button:hover {
+    background: white;
+    color: #5a67d8;
+}
+
+/* Tombol connect */
+.connect {
+    background: #ff4d6d;
+    color: white;
+}
+
+.connect:hover {
+    background: #ff1e4d;
+}
+
+/* Gambar bawah */
+.gambar {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 12px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.footer2 {
+    font-size: 11px;
+    opacity: 0.8;
+}
